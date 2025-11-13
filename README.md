@@ -1,4 +1,4 @@
-# 🏡 Homestay Booking Platform
+# 🏡 Good Room Application
 
 A full-stack application that enables users to search, book, and manage homestay accommodations across various locations. The platform offers a mobile application for users and a web-based dashboard for administrators.
 
@@ -79,8 +79,4 @@ homestay/
 ```
 
 
-## 📬 Contact
-
-For any inquiries or feedback, please reach out to [nguyenduyhungit17@gmail.com](mailto:nguyenduyhungit17@gmail.com).
-# GoodRoomProject
 # GoodRoomAndroidProject
